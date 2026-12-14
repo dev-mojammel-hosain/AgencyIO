@@ -1,5 +1,9 @@
 # AgencyIO
-[![View Live Website](https://shields.io)](https://dev-mojammel-hosain.github.io/AgencyIO/)
+<div align="center">
+  <a href="https://dev-mojammel-hosain.github.io/AgencyIO/" target="_blank">
+    <img src="https://shields.ioView_Live_Website-0F172A?style=for-the-badge" alt="View Live Website" />
+  </a>
+</div>
 ![AgencyIO website on desktop, laptop, tablet, and phone](./assets/prev2.png)
 
 ![AgencyIO service details, cart, search results, pricing, contact, terms, and privacy policy](./assets/prev1.png)
