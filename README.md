@@ -1,8 +1,8 @@
 # AgencyIO
 
-![AgencyIO website on desktop, laptop, tablet, and phone](./prev2.png)
+![AgencyIO website on desktop, laptop, tablet, and phone](./asserts/prev2.png)
 
-![AgencyIO service details, cart, search results, pricing, contact, terms, and privacy policy](./prev1.png)
+![AgencyIO service details, cart, search results, pricing, contact, terms, and privacy policy](./assets/prev1.png)
 
 **Cross-platform UI/UX design and responsive front-end development**
 
