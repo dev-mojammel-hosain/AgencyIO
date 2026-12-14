@@ -1,5 +1,5 @@
 # AgencyIO
-[![Live Demo](https://shields.io●_Live_Website-10B981?style=for-the-badge&logoColor=white)](https://dev-mojammel-hosain.github.io/agencyio/)
+[![Live Demo](https://shields.io)](https://dev-mojammel-hosain.github.io/agencyio/)
 
 
 ![AgencyIO website on desktop, laptop, tablet, and phone](./assets/prev2.png)
