@@ -1,10 +1,10 @@
 # AgencyIO
-<a href="https://github.io" target="_blank">
-  <img src="https://shields.io" alt="View Live Website Badge">
-</a>
-<a href="https://dev-mojammel-hosain.github.io/AgencyIO/" target="_blank">
-<img src="https://img.shields.io/badge/Live%20Demo-Visit-blue?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Live preview">
-</a>
+<div align="center">
+    <a href="https://dev-mojammel-hosain.github.io/AgencyIO/" target="_blank">
+    <img src="https://img.shields.io/badge/Live%20Demo-Visit-blue?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Live preview">
+    </a>
+    <br>
+</div>
 
 
 ![AgencyIO website on desktop, laptop, tablet, and phone](./assets/prev2.png)
@@ -15,7 +15,12 @@
 
 AgencyIO is a digital-services platform with a responsive website and a companion Android app design. I designed both experiences in Figma, built the web front end, and prepared templates and documentation for the backend and Android teams.
 
-[![View Live Website](https://shields.io)](https://dev-mojammel-hosain.github.io/AgencyIO/)
+<div align="center">
+    <a href="https://dev-mojammel-hosain.github.io/AgencyIO/" target="_blank">
+    <img src="https://img.shields.io/badge/Live%20Demo-Visit-blue?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Live preview">
+    </a>
+    <br>
+</div>
 
 ## What I built
 
