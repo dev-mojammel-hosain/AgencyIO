@@ -3,8 +3,8 @@
     <a href="https://dev-mojammel-hosain.github.io/AgencyIO/" target="_blank">
     <img src="https://img.shields.io/badge/Live%20Demo-Visit-blue?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Live preview">
     </a>
-    <br>
 </div>
+<br>
 
 
 ![AgencyIO website on desktop, laptop, tablet, and phone](./assets/prev2.png)
