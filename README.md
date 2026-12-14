@@ -1,9 +1,5 @@
 # AgencyIO
-<div align="center">
-  <a href="https://dev-mojammel-hosain.github.io/agencyio/">
-    <img src="https://shields.io" alt="View Live Website" height="45" />
-  </a>
-</div>
+[![View Live Website](https://shields.io)](https://dev-mojammel-hosain.github.io/agencyio/)
 
 
 ![AgencyIO website on desktop, laptop, tablet, and phone](./assets/prev2.png)
