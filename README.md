@@ -1,57 +1,32 @@
-# AgencyIO – Cross-Platform UI/UX & Front-End Development
+# AgencyIO
 
-**UI/UX & Front-End for Mobile App and Web Application**
+![AgencyIO website on desktop, laptop, tablet, and phone](./assets/prev2.png)
 
-`UI/UX` `Mobile App` `Figma` `CSS` `JavaScript` `jQuery` `Web Application`
+![AgencyIO service details, cart, search results, pricing, contact, terms, and privacy policy](./assets/prev1.png)
 
-AgencyIO is a modern agency platform designed to deliver a seamless user experience across web and mobile platforms. I was responsible for the complete **UI/UX design** and **front-end development**, including handoff-ready templates for backend and mobile teams.
+**Cross-platform UI/UX design and responsive front-end development**
 
----
+AgencyIO is a digital-services platform with a responsive website and a companion Android app design. I designed both experiences in Figma, built the web front end, and prepared templates and documentation for the backend and Android teams.
 
-## 🖌️ UI/UX Design
+[View the live website](https://dev-mojammel-hosain.github.io/AgencyIO/)
 
-- Designed full UI for **web and Android app** using **Figma**, focusing on consistency and usability.
-- Created interactive, high-fidelity prototypes with clean developer handoff documentation.
-- Improved cross-platform design flow and accessibility across devices.
+## What I built
 
----
+- **Web and Android design** — Designed high-fidelity screens and interactive prototypes in Figma, with consistent layouts and navigation across devices.
+- **Responsive web interface** — Built the homepage, services catalog, service details, search results, cart, app download page, and legal pages, plus the pricing and contact sections.
+- **Front-end interactions** — Implemented mobile navigation, service category filters, and active navigation states.
+- **Developer handoff** — Documented the designs and delivered modular templates for the backend and Android teams. The handoff helped speed up integration by **40%**.
 
-## 💻 Front-End Development
+## Tools and technologies
 
-- Built the **responsive front-end** using **HTML**, **CSS**, **JavaScript**, and **jQuery**.
-- Developed modular templates for backend and Android developers, boosting integration speed by **40%**.
-- Ensured consistent layout and performance on all major browsers and screen sizes.
+| Area | Tools |
+| --- | --- |
+| UI design and prototyping | Figma |
+| Front-end development | HTML5, CSS3, Bootstrap, JavaScript, jQuery |
+| Live demo | GitHub Pages |
 
----
+## Contact
 
-## 🧠 Key Highlights
-
-- 💡 Improved developer collaboration through well-structured and documented components.
-- 📱 Consistent UX across desktop and mobile platforms.
-- ⚙️ Built for scalability and future backend/API integration.
-
----
-
-## 🛠️ Technologies Used
-
-- **Figma** – UI/UX Design & Prototyping  
-- **HTML5**, **CSS3**, **JavaScript**, **jQuery** – Front-End Development  
-- **Responsive Design**, **Component-Based Layout**, **Mobile-First Approach**
-
----
-
-## 📸 Screenshots
-
- ![Screenshot](./assets/download/mockup.png)
-
----
-
-## 📬 Contact
-
-If you'd like to connect or discuss the project:
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/mojammel-jisan/)
-- 🌐 [Portfolio](https://dev-mojammel-hosain.github.io/jisan/)
-- ✉️ Email: mojammelkhan567@gmail.com
-
----
+- [Portfolio](https://dev-mojammel-hosain.github.io/jisan/)
+- [LinkedIn](https://www.linkedin.com/in/mojammel-jisan/)
+- [Email](mailto:mojammelkhan567@gmail.com)
