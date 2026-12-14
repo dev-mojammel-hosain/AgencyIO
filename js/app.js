@@ -83,37 +83,40 @@ const submitButton = document.getElementById('submit-button');
 const clearButton = document.getElementById('clear-button');
 const buttonContainer = document.querySelector('.button-container');
 
-
-collapseButton.addEventListener('click', (event) => {
-  tagList.classList.toggle('collapsed');
-  buttonContainer.classList.toggle('collapsed'); /* Toggle collapsed class on buttons container */
-  collapseButton.textContent = tagList.classList.contains('collapsed') ? 'v' : '^';
-});
-
-tagItems.forEach(tagItem => {
-  tagItem.addEventListener('click', () => {
-    tagItem.classList.toggle('selected');
+if (collapseButton && tagList && submitButton && clearButton && buttonContainer) {
+  collapseButton.addEventListener('click', (event) => {
+    tagList.classList.toggle('collapsed');
+    buttonContainer.classList.toggle('collapsed'); /* Toggle collapsed class on buttons container */
+    collapseButton.textContent = tagList.classList.contains('collapsed') ? 'v' : '^';
   });
-});
 
-submitButton.addEventListener('click', () => {
-  const selectedTags = document.querySelectorAll('.tag-item.selected');
-  const selectedValues = Array.from(selectedTags).map(tag => tag.textContent);
-  console.log('Selected tags:', selectedValues);
-});
-
-clearButton.addEventListener('click', () => {
   tagItems.forEach(tagItem => {
-    tagItem.classList.remove('selected');
+    tagItem.addEventListener('click', () => {
+      tagItem.classList.toggle('selected');
+    });
   });
-});
+
+  submitButton.addEventListener('click', () => {
+    const selectedTags = document.querySelectorAll('.tag-item.selected');
+    const selectedValues = Array.from(selectedTags).map(tag => tag.textContent);
+    console.log('Selected tags:', selectedValues);
+  });
+
+  clearButton.addEventListener('click', () => {
+    tagItems.forEach(tagItem => {
+      tagItem.classList.remove('selected');
+    });
+  });
+}
 // Tag End ==========================
 
 // Filter toggler Start ==========================
 const toggleButton = document.getElementById("filter-toggle");
 const slideContainer = document.getElementById("side-filter");
 
-toggleButton.addEventListener("click", () => {
-  slideContainer.classList.toggle("expanded");
-});
+if (toggleButton && slideContainer) {
+  toggleButton.addEventListener("click", () => {
+    slideContainer.classList.toggle("expanded");
+  });
+}
 // Filter toggler End ==========================

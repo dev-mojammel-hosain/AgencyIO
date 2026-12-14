@@ -8,8 +8,26 @@
   <link rel="stylesheet" href="css/bootstrap.min.css">
   <link rel="stylesheet" href="css/all.min.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <noscript><style>#preloader{display:none !important}</style></noscript>
 </head>
 <body>
+
+<!-- GSAP Preloader -->
+<div id="preloader" aria-hidden="true">
+  <div class="preloader-panels"><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="preloader-glow"></div>
+  <div class="preloader-orbit"></div>
+  <div class="preloader-orbit preloader-orbit--sm"></div>
+  <div class="preloader-inner">
+    <div class="preloader-brand" id="preloader-brand" aria-label="AgencyIO"></div>
+    <p class="preloader-tagline">Crafting digital experiences</p>
+    <div class="preloader-track"><span class="preloader-fill"></span></div>
+    <div class="preloader-count"><span class="preloader-count-num">0</span><i>%</i></div>
+  </div>
+  <span class="preloader-meta preloader-meta--tl">Loading experience</span>
+  <span class="preloader-meta preloader-meta--br">AgencyIO &copy; 2025</span>
+</div>
 
 <div class="overflow-wrp">
   
@@ -332,6 +350,9 @@
 <script src="js/jquery-1.12.4.min.js"></script>
 <script src="js/bootstrap.bundle.min.js"></script>
 <script src="js/app.js"></script>
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/animations.js"></script>
 
 </body>
 </html>
